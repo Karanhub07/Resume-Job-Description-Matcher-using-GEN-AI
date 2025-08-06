@@ -1,0 +1,6 @@
+gradio
+google-generativeai
+nltk
+pypdf
+sentence-transformers
+scikit-learn

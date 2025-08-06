@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pkl
+*.log
+*.DS_Store
+.env
+apikey.txt
+.gradio/
